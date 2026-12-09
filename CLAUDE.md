@@ -4,7 +4,7 @@
 ตามสัญญาณ PLC (Modbus TCP) และรับ SN จาก Keyence (TCP) — ภาพรวม / Flow ดู `README.md`
 
 ## กติกา
-- แก้เสร็จทุกครั้ง: Build ผ่าน + `--selftest` ผ่าน → `git commit` → `git push` ทันที (remote: GitHub `Board_Burner`, private)
+- แก้เสร็จทุกครั้ง: Build ผ่าน + `--selftest` ผ่าน → `git commit` → `git push` ทันที (remote `origin`: GitHub `Schecters/Board_Burner_MCU` — repo เดิม `Board_Burner` เลิกใช้แล้ว)
 - เครื่อง dev: `git` อาจไม่อยู่ใน PATH → `& "$env:ProgramFiles\Git\cmd\git.exe"`
 - ห้าม commit `*.cfg` (ค่าตั้งของเครื่อง), `logs/`, `bin/`, `obj/`
 - UI สร้างด้วยโค้ดใน `MainForm.cs` (ไม่มี Designer) — เพิ่มค่าตั้งใหม่ = เพิ่ม Property ใน `AppSettings.cs` (Category / DisplayName / Description) แล้วจะขึ้นใน Tab ตั้งค่า + บันทึกลง cfg เอง
